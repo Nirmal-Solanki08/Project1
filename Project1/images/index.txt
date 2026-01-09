@@ -1,0 +1,4 @@
+node.js > backend 
+http > express.js(library)
+auth > jwt(jsonwebtoken)
+db > mongodb > nosql > be = db > mongoose
